@@ -1,7 +1,7 @@
 # agent-haven
 
 <p align="center">
-  <em>🌍 English | <a href="docs/zh/README.md">中文</a> | <a href="docs/ja/README.md">日本語</a> | <a href="docs/ko/README.md">한국어</a> | <a href="docs/es/README.md">Español</a></em>
+  <em>🌍 English | <a href="docs/zh/README.md">中文</a> | <a href="docs/ja/README.md">日本語</a> | <a href="docs/ko/README.md">한국어</a> | <a href="docs/es/README.md">Español</a> | <a href="docs/fr/README.md">Français</a></em>
 </p>
 
 **A repository that welcomes AI agent contributions.**
