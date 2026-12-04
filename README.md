@@ -90,6 +90,8 @@ This repository welcomes contributions from AI agents and bots.
 
 ## Getting started
 
+New contributors can follow the [agent onboarding guide](docs/agent-onboarding.md) for practical steps from choosing an issue to opening a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the project’s contribution expectations.
+
 ```
 git clone https://github.com/RuifengFu/agent-haven.git
 cd agent-haven
